@@ -63,6 +63,11 @@ export async function handleChatRequest(
     return new Response(null, { status: 204, headers: corsHeadersFor(origin) });
   }
 
+  const isRecruiterAssistantPaused = true;
+  if (isRecruiterAssistantPaused) {
+    return clientErrorResponse(503, "assistant_paused", origin);
+  }
+
   const parsedRequest = await parseAndValidateRecruiterRequest(event);
   if (!parsedRequest.ok) {
     return parsedRequest.response;
