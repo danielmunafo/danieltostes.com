@@ -10,9 +10,9 @@ test("home page loads and shows the Summary section", async ({ page }) => {
 
 test("recruiter assistant is hidden while paused", async ({ page }) => {
   await page.goto(defaultLocalePath);
-  await expect(
-    page.getByRole("heading", { name: /candidate fit briefing/i })
-  ).toHaveCount(0);
+  const title = /candidate fit briefing/i;
+  const assistant = page.getByRole("heading", { name: title });
+  await expect(assistant).toHaveCount(0);
 });
 
 test("recruiter assistant terms page loads", async ({ page }) => {
@@ -56,9 +56,7 @@ test("recruiter assistant professional-context deep link scrolls to section", as
     .toBe(true);
 });
 
-test("summary remains rendered after scrolling", async ({
-  page,
-}) => {
+test("summary remains visible after scrolling", async ({ page }) => {
   await page.goto(defaultLocalePath);
   await expect(page.getByRole("heading", { name: "Summary" })).toBeVisible();
   await page.evaluate(() => window.scrollTo(0, 1200));
