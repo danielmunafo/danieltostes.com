@@ -9,7 +9,7 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     environment: ${{ github.event_name == 'pull_request' && 'dev' || 'production' }}
     steps:
       - uses: actions/checkout@v4
