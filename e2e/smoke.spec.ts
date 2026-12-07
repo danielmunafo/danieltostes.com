@@ -8,11 +8,11 @@ test("home page loads and shows the Summary section", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "Summary" })).toBeVisible();
 });
 
-test("candidate fit briefing hero is visible", async ({ page }) => {
+test("recruiter assistant is hidden while paused", async ({ page }) => {
   await page.goto(defaultLocalePath);
   await expect(
     page.getByRole("heading", { name: /candidate fit briefing/i })
-  ).toBeVisible();
+  ).toHaveCount(0);
 });
 
 test("recruiter assistant terms page loads", async ({ page }) => {
@@ -56,7 +56,7 @@ test("recruiter assistant professional-context deep link scrolls to section", as
     .toBe(true);
 });
 
-test("summary remains reachable after scrolling past assistant", async ({
+test("summary remains rendered after scrolling", async ({
   page,
 }) => {
   await page.goto(defaultLocalePath);
