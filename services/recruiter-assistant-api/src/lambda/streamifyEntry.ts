@@ -52,9 +52,12 @@ async function streamifyHandler(
     return;
   }
 
+  // Resume chat by clearing the pause at the deployed Lambda entry point.
   let webResponse: Response;
   try {
-    webResponse = await handleChatRequest(event as LambdaHttpEvent);
+    webResponse = await handleChatRequest(event as LambdaHttpEvent, {
+      isPaused: true,
+    });
   } catch (err) {
     logInternalServerError("streamifyHandler", err);
     const out = awslambda.HttpResponseStream.from(responseStream, {
