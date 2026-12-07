@@ -106,7 +106,8 @@ jobs:
   rag-index:
     needs: test-and-build
     runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/main' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository)
+    # Re-enable this job when the recruiter assistant resumes.
+    if: false && (github.ref == 'refs/heads/main' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository))
     environment: ${{ github.event_name == 'pull_request' && 'dev' || 'production' }}
     permissions:
       id-token: write

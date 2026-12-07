@@ -49,7 +49,8 @@ function finalizeRejectedTrace(
  * Core HTTP handler: returns a Web `Response` (streaming body for POST / chat).
  */
 export async function handleChatRequest(
-  event: LambdaHttpEvent
+  event: LambdaHttpEvent,
+  { isPaused = false }: { isPaused?: boolean } = {}
 ): Promise<Response> {
   const path = getPath(event);
   if (path === "/feedback" || path === "/feedback/") {
@@ -61,6 +62,10 @@ export async function handleChatRequest(
 
   if (method === "OPTIONS") {
     return new Response(null, { status: 204, headers: corsHeadersFor(origin) });
+  }
+
+  if (isPaused) {
+    return clientErrorResponse(503, "assistant_paused", origin);
   }
 
   const parsedRequest = await parseAndValidateRecruiterRequest(event);
