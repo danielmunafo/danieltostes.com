@@ -128,8 +128,8 @@
         ]
       },
       {
-        "title": "Mobile Overdraft Hiring - Distributed SAGA Orchestrator",
-        "description": "Designed a distributed SAGA orchestrator for mobile overdraft enrollment. Event-driven, high-concurrency workflow with bounded retries, DLQ handling, and zero-downtime rollout in a regulated system.",
+        "title": "Overdraft Setup in the Banking App",
+        "description": "Customers could set up an overdraft in Itaú’s banking app. I routed unresolved requests to support so staff could see which step needed attention.",
         "chips": [
           "Complexity: Extreme",
           "Concurrency: High",
@@ -293,7 +293,7 @@
         "period": "Jun/2020 - Oct/2020",
         "position": "Software Engineer",
         "desc": [
-          "Designed and developed a distributed SAGA-based orchestration service for mobile overdraft enrollment, enabling customers to subscribe to the product from mobile channels while coordinating authorization, risk checks, account updates, notifications, and failure handling across backend systems.",
+          "I built the flow for setting up an overdraft in Itaú’s banking app. I used a distributed SAGA to coordinate authorization, risk checks, account updates and notifications. If retries failed, support could see which step needed attention.",
           "Implemented a state-machine-driven orchestration layer with Spring Boot State Machine, Kafka event streams, Avro schemas, Cassandra saga state snapshots, asynchronous retry policies, compensation paths, and observability so long-running financial workflows could recover after partial failures.",
           "Built high-throughput batch tooling for interest-free overdraft promotions, including an Angular upload interface, Java backend batch workers, Cassandra event storage, OpenShift deployment, IBM MQ integration with legacy mainframe systems, idempotent messaging, retries, and audit-friendly processing.",
           "Coordinated dependencies with architecture, SRE, operations, analysts, and compliance stakeholders through written specifications, cutover plans, technical walkthroughs, and validation evidence for regulated banking workflows."

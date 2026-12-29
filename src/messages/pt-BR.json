@@ -128,8 +128,8 @@
         ]
       },
       {
-        "title": "Contratação de Cheque Especial Mobile - Orquestrador SAGA Distribuído",
-        "description": "Projetei um orquestrador SAGA distribuído para adesão de cheque especial via mobile. Fluxo event-driven e de alta concorrência com retentativas limitadas, DLQ e implantação com zero downtime em sistema regulado.",
+        "title": "Cheque especial pelo app",
+        "description": "Os clientes podiam contratar o cheque especial pelo app do Itaú. Encaminhei as solicitações pendentes ao suporte para que a equipe pudesse ver em qual etapa cada uma parou.",
         "chips": [
           "Complexidade: Extrema",
           "Concorrência: Alta",
@@ -293,7 +293,7 @@
         "period": "Jun/2020 - Out/2020",
         "position": "Engenheiro de Software",
         "desc": [
-          "Projetei e desenvolvi um serviço de orquestração distribuído baseado em SAGA para adesão mobile a cheque especial, permitindo que clientes contratassem o produto pelo mobile enquanto coordenava autorização, checagens de risco, atualizações de conta, notificações e tratamento de falhas entre sistemas backend.",
+          "Criei o fluxo de contratação do cheque especial pelo app do Itaú. Usei uma SAGA distribuída para coordenar a autorização, a análise de risco, a atualização da conta e as notificações. Se as novas tentativas falhassem, o suporte conseguia identificar a etapa pendente.",
           "Implementei uma camada de orquestração orientada a máquina de estados com Spring Boot State Machine, streams Kafka, schemas Avro, snapshots de saga no Cassandra, políticas de retentativa assíncrona, caminhos de compensação e observabilidade para que fluxos financeiros longos se recuperassem após falhas parciais.",
           "Construí ferramentas batch de alto throughput para promoções de cheque especial sem juros, incluindo interface de upload Angular, workers batch Java, armazenamento de eventos no Cassandra, deploy OpenShift, integração IBM MQ com mainframes legados, mensageria idempotente, retentativas e processamento auditável.",
           "Coordenei dependências com arquitetura, SRE, operações, analistas e compliance por especificações escritas, planos de cutover, walkthroughs técnicos e evidências de validação para fluxos bancários regulados."

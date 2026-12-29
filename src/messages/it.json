@@ -128,8 +128,8 @@
         ]
       },
       {
-        "title": "Assunzione Scoperto Mobile - Orchestratore SAGA Distribuito",
-        "description": "Ho progettato un orchestratore SAGA distribuito per l'adesione allo scoperto via mobile. Flusso event-driven e ad alta concorrenza con retry limitati, gestione DLQ e rollout a zero downtime in un sistema regolamentato.",
+        "title": "Attivazione del fido dall’app della banca",
+        "description": "I clienti potevano attivare un fido dall’app di Itaú. Ho inoltrato le richieste irrisolte all’assistenza affinché il personale potesse vedere in quale fase si erano fermate.",
         "chips": [
           "Complessità: Estrema",
           "Concorrenza: Alta",
@@ -293,7 +293,7 @@
         "period": "Giu/2020 - Ott/2020",
         "position": "Ingegnere Software",
         "desc": [
-          "Ho progettato e sviluppato un servizio di orchestrazione distribuito basato su SAGA per adesione mobile allo scoperto, permettendo ai clienti di sottoscrivere il prodotto dal mobile coordinando autorizzazione, check di rischio, aggiornamenti conto, notifiche e gestione fallimenti tra sistemi backend.",
+          "Ho sviluppato la procedura per attivare un fido dall’app di Itaú. Ho usato una SAGA distribuita per coordinare autorizzazione, valutazione del rischio, aggiornamento del conto e notifiche. Se i tentativi fallivano, l’assistenza poteva individuare il passaggio da verificare.",
           "Ho implementato un layer di orchestrazione guidato da macchina a stati con Spring Boot State Machine, stream Kafka, schema Avro, snapshot saga su Cassandra, policy di retry asincrone, percorsi di compensazione e osservabilità così i flussi finanziari long-running si recuperassero dopo fallimenti parziali.",
           "Ho costruito tooling batch ad alto throughput per promozioni scoperto senza interessi, inclusa interfaccia upload Angular, worker batch Java, storage eventi Cassandra, deploy OpenShift, integrazione IBM MQ con mainframe legacy, messaggistica idempotente, retry e processing audit-friendly.",
           "Ho coordinato dipendenze con architettura, SRE, operations, analisti e compliance tramite specifiche scritte, piani di cutover, walkthrough tecnici ed evidenze di validazione per flussi bancari regolamentati."

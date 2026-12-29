@@ -1,6 +1,6 @@
 ### Executive Summary
 
-Designed and delivered a distributed SAGA-based orchestration service that enabled customers to subscribe to the overdraft product (“Cheque Especial”) directly through mobile channels, replacing a more branch/manual-dependent enrollment path with a digital, event-driven workflow.
+I built the flow that let customers set up an overdraft (Cheque Especial) directly in Itaú’s banking app. Customers could complete a standard request without visiting a branch. If retries failed, I sent the request to a support queue with the last confirmed step so staff could see where to intervene.
 
 The service coordinated multiple banking domains—including authorization, risk assessment, account updates, and customer notification—while preserving eventual consistency, operational recoverability, and auditability in a regulated financial environment. Each enrollment was modeled as a deterministic state-machine workflow, with state snapshots persisted in Cassandra and asynchronous domain coordination handled through Kafka.
 

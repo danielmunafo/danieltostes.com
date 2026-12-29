@@ -14,9 +14,7 @@ describe("ImpactSection", () => {
       screen.getByText(/AI-Driven Personalized Content in Transactional Emails/)
     ).toBeInTheDocument();
     expect(
-      screen.getByText(
-        /Mobile Overdraft Hiring - Distributed SAGA Orchestrator/
-      )
+      screen.getByText("Overdraft Setup in the Banking App")
     ).toBeInTheDocument();
   });
 

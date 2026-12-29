@@ -128,8 +128,8 @@
         ]
       },
       {
-        "title": "Contratación de Descubierto Móvil - Orquestador SAGA Distribuido",
-        "description": "Diseñé un orquestador SAGA distribuido para la adhesión a descubierto vía móvil. Flujo event-driven y de alta concurrencia con reintentos acotados, DLQ y despliegue con cero downtime en un sistema regulado.",
+        "title": "Sobregiro desde la app del banco",
+        "description": "Los clientes podían contratar un sobregiro desde la app de Itaú. Derivé las solicitudes sin resolver al equipo de soporte para que pudiera ver en qué paso se había detenido cada una.",
         "chips": [
           "Complejidad: Extrema",
           "Concurrencia: Alta",
@@ -293,7 +293,7 @@
         "period": "Jun/2020 - Oct/2020",
         "position": "Ingeniero de Software",
         "desc": [
-          "Diseñé y desarrollé un servicio de orquestación distribuido basado en SAGA para alta móvil de descubierto, permitiendo que clientes contrataran el producto desde el móvil mientras coordinaba autorización, comprobaciones de riesgo, actualizaciones de cuenta, notificaciones y manejo de fallos entre sistemas backend.",
+          "Desarrollé el proceso para contratar un sobregiro desde la app de Itaú. Usé una SAGA distribuida para coordinar la autorización, la evaluación de riesgos, la actualización de la cuenta y las notificaciones. Si fallaban los reintentos, el equipo de soporte podía identificar el paso pendiente.",
           "Implementé una capa de orquestación orientada a máquina de estados con Spring Boot State Machine, streams Kafka, esquemas Avro, snapshots de saga en Cassandra, políticas de reintento asíncronas, rutas de compensación y observabilidad para que flujos financieros largos se recuperaran tras fallos parciales.",
           "Construí herramientas batch de alto throughput para promociones de descubierto sin intereses, incluyendo interfaz de carga Angular, workers batch Java, almacenamiento de eventos en Cassandra, despliegue OpenShift, integración IBM MQ con mainframes legados, mensajería idempotente, reintentos y procesamiento auditable.",
           "Coordiné dependencias con arquitectura, SRE, operaciones, analistas y cumplimiento mediante especificaciones escritas, planes de cutover, walkthroughs técnicos y evidencias de validación para flujos bancarios regulados."

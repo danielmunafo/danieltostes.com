@@ -1,6 +1,6 @@
 ### Resumen Ejecutivo
 
-Diseñé y entregué un servicio de orquestación distribuido basado en SAGA que permitió a los clientes contratar el producto de descubierto (“Cheque Especial”) directamente por canales móviles, sustituyendo una ruta de alta más dependiente de sucursal/manual por un flujo digital orientado a eventos.
+Desarrollé el proceso para contratar un sobregiro (Cheque Especial) desde la app de Itaú. En los casos habituales, los clientes podían completar la solicitud sin ir a una sucursal. Si fallaban los reintentos, enviaba la solicitud a la cola de soporte con el último paso confirmado para que el equipo supiera dónde intervenir.
 
 El servicio coordinó múltiples dominios bancarios — incluyendo autorización, evaluación de riesgo, actualización de cuenta y notificación al cliente — preservando consistencia eventual, recuperabilidad operativa y auditabilidad en un entorno financiero regulado. Cada alta se modeló como un flujo determinista en máquina de estados, con snapshots de estado persistidos en Cassandra y coordinación asíncrona entre dominios mediante Kafka.
 
