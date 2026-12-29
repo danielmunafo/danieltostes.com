@@ -1,6 +1,6 @@
 ### Resumo Executivo
 
-Projetei e entreguei um serviço de orquestração distribuído baseado em SAGA que permitiu aos clientes contratar o produto de cheque especial (“Cheque Especial”) diretamente pelos canais mobile, substituindo um caminho de adesão mais dependente de agência/manual por um fluxo digital orientado a eventos.
+Criei o fluxo de contratação do cheque especial pelo app do Itaú. Nos casos de rotina, os clientes podiam concluir a contratação sem ir à agência. Quando as novas tentativas falhavam, eu encaminhava a solicitação à fila de suporte com a última etapa confirmada para que a equipe soubesse onde intervir.
 
 O serviço coordenou múltiplos domínios bancários — incluindo autorização, avaliação de risco, atualização de conta e notificação ao cliente — preservando consistência eventual, recuperabilidade operacional e auditabilidade em um ambiente financeiro regulado. Cada adesão foi modelada como um fluxo determinístico em máquina de estados, com snapshots de estado persistidos no Cassandra e coordenação assíncrona entre domínios via Kafka.
 

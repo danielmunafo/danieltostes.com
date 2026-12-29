@@ -1,6 +1,6 @@
 ### Sintesi Esecutiva
 
-Ho progettato e consegnato un servizio di orchestrazione distribuito basato su SAGA che ha permesso ai clienti di sottoscrivere il prodotto di scoperto (“Cheque Especial”) direttamente dai canali mobile, sostituendo un percorso di adesione più dipendente da filiale/manuale con un flusso digitale event-driven.
+Ho sviluppato la procedura per attivare un fido (Cheque Especial) dall’app di Itaú. Nei casi ordinari, i clienti potevano completare la richiesta senza andare in filiale. Se i tentativi fallivano, inoltravo la richiesta alla coda di assistenza con l’ultimo passaggio confermato, così il personale sapeva dove intervenire.
 
 Il servizio ha coordinato più domini bancari — inclusi autorizzazione, valutazione del rischio, aggiornamento conto e notifica al cliente — preservando consistenza eventuale, recuperabilità operativa e auditabilità in un ambiente finanziario regolamentato. Ogni adesione è stata modellata come un flusso deterministico a macchina a stati, con snapshot di stato persistiti su Cassandra e coordinazione asincrona tra domini tramite Kafka.
 
